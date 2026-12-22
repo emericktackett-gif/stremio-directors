@@ -1,0 +1,23 @@
+{
+  "id": "community.gundam.row",
+  "version": "1.0.0",
+  "name": "Gundam",
+  "description": "Gundam TV series and films in release order.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "series",
+    "movie"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "gundam",
+      "name": "Gundam"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}
