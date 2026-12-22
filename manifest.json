@@ -1,0 +1,34 @@
+{
+  "id": "community.letterboxd.directors",
+  "version": "1.0.0",
+  "name": "Letterboxd Directors",
+  "description": "A Directors row: each tile is a director, and their films are laid out like episodes.",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "series"
+      ],
+      "idPrefixes": [
+        "lbdir_"
+      ]
+    }
+  ],
+  "types": [
+    "series"
+  ],
+  "idPrefixes": [
+    "lbdir_"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "lb-directors",
+      "name": "Directors"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}
