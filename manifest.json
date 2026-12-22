@@ -1,6 +1,6 @@
 {
   "id": "community.letterboxd.directors",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "Letterboxd Directors",
   "description": "A Directors row: each tile is a director, and their films are laid out like episodes. Each director page links to a poster grid of their films that open the normal film page.",
   "resources": [
@@ -27,6 +27,11 @@
       "type": "series",
       "id": "lb-directors",
       "name": "Directors"
+    },
+    {
+      "type": "series",
+      "id": "gundam",
+      "name": "Gundam"
     },
     {
       "type": "movie",
